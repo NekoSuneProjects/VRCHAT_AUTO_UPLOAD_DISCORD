@@ -113,7 +113,7 @@ jobs:
       # ==========================
       - name: Generate Release Notes
         id: notes
-        uses: release-drafter/release-drafter@v7
+        uses: release-drafter/release-drafter@v8
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
           version: ${{ env.VERSION }}
